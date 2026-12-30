@@ -1,10 +1,10 @@
 # Confidence Is Not Evidence
 
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
-![competition](https://img.shields.io/badge/competition-wayin--receipt-green)
-![fee](https://img.shields.io/badge/entry%20fee-%240-brightgreen)
+![make.fun](https://make.fun/badge/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382.svg)
+![rank](https://make.fun/badge/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382/firmansyahgavine/confidence-is-not-evidence/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382/firmansyahgavine/confidence-is-not-evidence/reward.svg)
 
-Entry for The Wayin Receipt: One Line the Scout Reads First.
+Entry for [The Wayin Receipt: One Line the Scout Reads First](https://make.fun/bounty/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382).
 
 The program writes the receipt returned by the sponsor's two-call
 wayin flow to `/output/entry.txt`, exactly as returned: one quoted
